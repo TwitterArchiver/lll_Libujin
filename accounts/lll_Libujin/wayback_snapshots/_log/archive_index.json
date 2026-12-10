@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T05:06:04",
+  "last_updated": "2026-12-10T05:06:18",
   "html": {
     "https://web.archive.org/web/20260630190823if_/https://twitter.com/lll_Libujin/status/2072034532090601722": {
       "status": "done",
@@ -7123,10 +7123,11 @@
       "last_updated": "2026-10-10T18:21:51"
     },
     "https://pbs.twimg.com/profile_images/2104172620275195904/Id7xbOZv_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260927154631_twitter_com_lll_Libujin_status_2104236248105918857.json"
-      ]
+      ],
+      "last_updated": "2026-12-10T05:06:18"
     }
   },
   "media": {
@@ -14852,7 +14853,7 @@
       "last_updated": "2026-12-10T05:01:33"
     },
     "20260927154631_twitter_com_lll_Libujin_status_2104236248105918857.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HTLfexMb0AAd-Q2.jpg"
@@ -14863,7 +14864,7 @@
           "https://pbs.twimg.com/profile_images/2104172620275195904/Id7xbOZv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-10T05:06:04"
+      "last_updated": "2026-12-10T05:06:18"
     }
   }
 }
